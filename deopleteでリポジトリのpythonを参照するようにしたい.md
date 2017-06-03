@@ -11,3 +11,6 @@ The default key for autocompletion is <Ctrl-x><Ctrl-o> and <Ctrl-P> for going up
 Error: Required vim compiled with +python
 E117: 未知の関数です: pythoncomplete#Complete
 ```
+
+* https://github.com/zchee/deoplete-jedi/wiki/Setting-up-Python-for-Neovim
+* https://github.com/pyenv/pyenv-virtualenv#activate-virtualenv
